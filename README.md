@@ -1,6 +1,6 @@
 # A multivariate spatial model for ordinal survey-based data
 
-Paper under review: https://arxiv.org/abs/2507.20944
+https://doi.org/10.1002/bimj.70209
 
 This repository contains the `R` code used to reproduce the full case study. The implementation is based on the `NIMBLE` Bayesian inference MCMC package.
 
